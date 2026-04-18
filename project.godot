@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="Godoting"
-run/main_scene="uid://ba7qvpgkqx321"
+run/main_scene="uid://lggjnl6swyx5"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/stretch/mode="canvas_items"
 
 [input]
 

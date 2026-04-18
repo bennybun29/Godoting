@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bdugbids7bipf"
+path="res://.godot/imported/Carmen Overture _Toreador_ (Music Box).mp3-32826efcd8e59c32246513801fe7e15f.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/Carmen Overture _Toreador_ (Music Box).mp3"
+dest_files=["res://.godot/imported/Carmen Overture _Toreador_ (Music Box).mp3-32826efcd8e59c32246513801fe7e15f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

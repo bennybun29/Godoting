@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ccsonfx85bijo" path="res://assets/terrains/Terrain (16x16).png" id="2_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://bwsi5ttghc7ce" path="res://scenes/main_character.tscn" id="3_tbgi4"]
 [ext_resource type="Script" uid="uid://cns0kh7hqmjpu" path="res://scenes/main_character.gd" id="4_jyhfs"]
+[ext_resource type="AudioStream" uid="uid://bdugbids7bipf" path="res://assets/audio/Carmen Overture _Toreador_ (Music Box).mp3" id="5_tbgi4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tefeu"]
 texture = ExtResource("2_jyhfs")
@@ -193,3 +194,7 @@ tile_set = SubResource("TileSet_o6xl0")
 [node name="CharacterBody2D" parent="." unique_id=1008051935 instance=ExtResource("3_tbgi4")]
 position = Vector2(62, 204)
 script = ExtResource("4_jyhfs")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=10609528]
+stream = ExtResource("5_tbgi4")
+autoplay = true
